@@ -1,0 +1,119 @@
+<!-- 
+NAME:MUAZ IKHWANUL BIN MAZELI @ MAZELAN
+REGISTRATION NUMBER:25DIT24F1195
+CLASS:DIT3A
+ASSESSMENT: PRACTICAL WORK 2
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Item Booking - Home</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+<video autoplay muted loop playsinline id="bgVideo">
+  <source src="background.mp4" type="video/mp4">
+</video>
+
+<nav class="navbar navbar-expand-lg gold-bar shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-gold">ItemBooking</a>
+    <div>
+      <a class="nav-link text-gold fw-semibold" href="index.html">Home</a>
+      <a class="nav-link text-gold fw-semibold" href="booking.html">Booking</a>
+      <a class="nav-link text-gold fw-semibold" href="item.html">Items</a>
+    </div>
+  </div>
+</nav>
+
+<header class="text-center py-5 fade-bright">
+  <h1 class="text-gold fw-bold">Welcome to Item Booking System</h1>
+  <p class="text-muted intro-text">
+    IT/Engineering Laboratory Equipment refers to technical equipment and tools</br>
+    used for the purposes of learning, research, testing and development of 
+    digital and electronic systems in a laboratory environment.
+  </p>
+</header>
+
+
+<div class="container w-50 glass-card">
+  <h4 class="text-gold text-center fw-bold mb-3">Login</h4>
+  <input id="username" class="form-control mb-2" placeholder="Username">
+  <input id="password" type="password" class="form-control mb-3" placeholder="Password">
+  <button class="btn btn-gold w-100" onclick="login()">Login</button>
+  <div id="loginError" class="alert alert-danger text-center d-none mt-2">
+    ❌ Incorrect username or password
+  </div>
+</div>
+
+<div id="carouselExample" class="carousel slide container mt-4" data-bs-ride="carousel">
+
+
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2"></button>
+    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="3"></button>
+  </div>
+
+  
+ <div class="carousel-inner rounded border-gold">
+    <div class="carousel-item active">
+      <img src="raspberrypi.jpg" class="d-block w-100">
+    </div>
+    <div class="carousel-item">
+      <img src="arduino.jpg" class="d-block w-100">
+    </div>
+    <div class="carousel-item">
+      <img src="soldering set.jpg" class="d-block w-100">
+    </div>
+    <div class="carousel-item">
+      <img src="testing multimeter.jpg" class="d-block w-100">
+    </div>
+  </div>
+
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+
+
+
+<footer class="text-center mt-4 gold-bar py-2">
+  <small class="text-gold">&copy; 2025 Item Booking</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  
+//UNTUK LOGIN
+function login() {
+  let user = document.getElementById("username").value;
+  let pass = document.getElementById("password").value;
+
+  const correctUser = "Muaz";
+  const correctPass = "Muaz4";
+
+  if (user === correctUser && pass === correctPass) {
+    window.location.href = "booking.html";
+  } else {
+    document.getElementById("loginError").classList.remove("d-none");
+  }
+}
+</script>
+
+</body>
+</html>
+
